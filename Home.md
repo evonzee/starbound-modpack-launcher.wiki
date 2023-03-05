@@ -79,3 +79,7 @@ Current mod listing on the server is as follows:
 * Grayles - Proper Rest
 * Armor Augments
 * FU BYOS Modded Race Pack
+* Arcana
+* Instant Crafting for Arcana
+* Enhanced Storage Patch for Arcana
+* Gardenbot 2 Arcana Patch
